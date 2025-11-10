@@ -1,0 +1,147 @@
+/* src/pages/Home.css */
+
+.home-container {
+  font-family: "Arial", sans-serif;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(90deg, #a1c4fd, #c2e9fb);
+  text-align: center;
+  padding: 80px 20px;
+  border-radius: 0 0 30px 30px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #0b3d91;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.hero-button {
+  padding: 12px 25px;
+  background-color: #ff6b6b;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #ff4757;
+}
+
+/* Entity Cards */
+.entities {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 40px 20px;
+  gap: 20px;
+}
+
+.entity-card {
+  background-color: #f1f7ff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.entity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.entity-icon {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.entity-button {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 8px 20px;
+  background-color: #0b3d91;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.entity-button:hover {
+  background-color: #1e5fc8;
+}
+
+/* How It Works Section */
+.how-it-works {
+  background-color: #eef6ff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.how-it-works h2 {
+  margin-bottom: 40px;
+  color: #0b3d91;
+}
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.step {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Health Tips Slider */
+.health-tips {
+  background-color: #dff6ff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.health-tips h2 {
+  margin-bottom: 30px;
+  color: #0b3d91;
+}
+
+.tips-slider {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding-bottom: 10px;
+}
+
+.tip-card {
+  min-width: 200px;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+.tip-card p {
+  font-size: 1rem;
+  margin: 0;
+}
